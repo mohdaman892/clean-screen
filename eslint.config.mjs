@@ -12,6 +12,11 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Engine files copied in by scripts/setup-assets.mjs (git-ignored, third-party, minified).
+    "public/ort/**",
+    "public/tesseract/**",
+    "public/paddleocr/**",
+    "public/models/**",
   ]),
 ]);
 
